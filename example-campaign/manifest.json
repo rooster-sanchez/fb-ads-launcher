@@ -1,0 +1,43 @@
+{
+  "campaign": {
+    "name": "2026-04-22_Demo_BroadTest_US",
+    "objective": "OUTCOME_TRAFFIC",
+    "daily_budget_usd": 20,
+    "buying_type": "AUCTION",
+    "special_ad_categories": []
+  },
+  "ad_sets": [
+    {
+      "name": "Broad_US_18-65",
+      "targeting": {
+        "type": "broad",
+        "geo": ["US"],
+        "age_min": 18,
+        "age_max": 65,
+        "genders": ["all"]
+      },
+      "optimization_goal": "LINK_CLICKS",
+      "billing_event": "IMPRESSIONS",
+      "ads": [
+        {
+          "name": "2026-04-22_Demo_Broad_Static-01",
+          "creative_file": "creatives/static_01.jpg",
+          "primary_text": "This is the primary text of your Facebook ad. It's what your reader sees first, so keep the hook strong.",
+          "headline": "A short, scroll-stopping headline",
+          "description": "Optional subheadline shown on desktop feed.",
+          "cta": "LEARN_MORE",
+          "landing_url": "https://example.com/demo"
+        },
+        {
+          "name": "2026-04-22_Demo_Broad_Static-02",
+          "creative_file": "creatives/static_02.jpg",
+          "primary_text": "A second ad variation. Run multiple ads per ad set so Meta can pick the winner.",
+          "headline": "Different angle, same audience",
+          "description": "",
+          "cta": "SHOP_NOW",
+          "landing_url": "https://example.com/demo"
+        }
+      ]
+    }
+  ]
+}
